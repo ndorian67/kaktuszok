@@ -17,7 +17,7 @@ header{
     grid-area: h;
     text-align: center;
     padding-bottom: 30px;
-    background-color: aqua;
+    background-color: rgb(6, 105, 185);
     color: white;
     font-size: 20px;
 }
