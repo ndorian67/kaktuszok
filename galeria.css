@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6dfdf;
+    margin: 0;
+    font-family: "Times New Roman", serif;
+  }
+
+main{
+    width: 650px;
+    margin: 10px auto;
+    padding: 8px;
+    background-color: white;
+}
+
+header{
+    background-color: #08b8f3;
+  border: 3px solid #0691d6;
+  border-radius: 5px;
+  text-align: center;
+  padding: 25px 0;
+}
+h1{
+    margin: 0;
+    color: white;
+    font-size: 45px;
+}
+nav {
+    background-color: #0994da;
+    border: 2px solid #076fa3;
+    border-radius: 5px;
+    margin: 8px 0;
+    padding: 8px;
+  }
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+  }
+  nav a {
+    display: block;
+    padding: 5px 12px;
+    color: #ffd54f;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+  }
+  nav a.aktiv {
+    background-color: #00bfff;
+    color: white;
+  }
+  .galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 15px;
+    margin: 10px 0;
+  }
+  .galeria div {
+    border: 2px solid #00a2ff;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  footer {
+    background-color: #00bfff;
+    border: 3px solid #0088cc;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+  }
+  
